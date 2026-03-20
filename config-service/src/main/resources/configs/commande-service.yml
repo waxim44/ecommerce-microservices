@@ -1,0 +1,3 @@
+app:
+  name: commande-service
+  description: Service de gestion des commandes

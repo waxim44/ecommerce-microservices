@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://commande-db:5432/commande_db
+  config:
+    import: optional:configserver:http://config-service:8888
+eureka:
+  client:
+    service-url:
+      defaultZone: http://discovery-service:8761/eureka/

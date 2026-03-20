@@ -1,0 +1,4 @@
+# Shared config for catalogue-service (served by config-server)
+app:
+  name: catalogue-service
+  description: Service de gestion du catalogue produits

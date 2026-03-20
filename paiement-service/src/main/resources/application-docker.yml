@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://paiement-db:5432/paiement_db
+  config:
+    import: optional:configserver:http://config-service:8888
+eureka:
+  client:
+    service-url:
+      defaultZone: http://discovery-service:8761/eureka/

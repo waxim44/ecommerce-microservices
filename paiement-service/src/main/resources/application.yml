@@ -1,0 +1,25 @@
+server:
+  port: 8083
+spring:
+  application:
+    name: paiement-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/paiement_db
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+  config:
+    import: optional:configserver:http://localhost:8888
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
